@@ -12,7 +12,7 @@
     "@openzeppelin/contracts": "^4.9.6",
     "@openzeppelin/hardhat-upgrades": "^3.2.1",
     "ethers": "^6.13.2",
-    "hardhat": "^2.22.8",
+    "hardhat": "^2.30.0",
     "uid": "^2.0.2"
   },
   "overrides": {
