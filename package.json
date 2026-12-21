@@ -14,5 +14,8 @@
     "ethers": "^6.13.2",
     "hardhat": "^2.22.8",
     "uid": "^2.0.2"
+  },
+  "overrides": {
+    "elliptic": "6.6.1"
   }
 }
