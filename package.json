@@ -9,7 +9,7 @@
     "@chainlink/env-enc": "^1.0.5",
     "@nomicfoundation/hardhat-ethers": "^3.0.6",
     "@nomicfoundation/hardhat-toolbox": "^5.0.0",
-    "@openzeppelin/contracts": "^4.9.6",
+    "@openzeppelin/contracts": "4.9.6",
     "@openzeppelin/hardhat-upgrades": "^3.2.1",
     "ethers": "^6.13.2",
     "hardhat": "^2.22.8",
@@ -28,6 +28,7 @@
     "ws@8": "8.23.0",
     "picomatch@2": "2.3.2",
     "picomatch@4": "4.0.4",
-    "@openzeppelin/contracts-upgradeable": "4.9.6"
+    "@openzeppelin/contracts-upgradeable": "4.9.6",
+    "@openzeppelin/contracts": "4.9.6"
   }
 }
